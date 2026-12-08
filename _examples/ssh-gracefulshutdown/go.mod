@@ -1,6 +1,6 @@
 module github.com/engity-com/ssh-server-go/_examples/ssh-gracefulshutdown
 
-go 1.27.0
+go 1.26.9
 
 replace github.com/engity-com/ssh-server-go => ../..
 

@@ -1,6 +1,6 @@
 module github.com/engity-com/ssh-server-go
 
-go 1.27.0
+go 1.26.9
 
 require (
 	github.com/anmitsu/go-shlex v0.0.0-20200514113438-38f4b401e2be
