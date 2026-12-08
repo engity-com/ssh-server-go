@@ -68,6 +68,36 @@ jobs:
       - name: Test
         run: mise run test:go
 
+  test-go-versions:
+    name: Build and test Go ${{ matrix.go-version }}
+    runs-on: ubuntu-latest
+    env:
+      GOTOOLCHAIN: local
+    strategy:
+      fail-fast: false
+      matrix:
+        go-version: [ "1.26.9", "1.27.0" ]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Install MISE
+        uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
+        with:
+          tool_versions: |
+            golang ${{ matrix.go-version }}
+
+      - name: Install dependencies
+        run: mise run install:go
+
+      - name: Build
+        run: mise exec -- go build -mod=readonly ./...
+
+      - name: Test
+        run: mise run test:go
+
   race-go:
     name: Test Go code with race detector
     runs-on: ubuntu-latest

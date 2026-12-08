@@ -33,7 +33,7 @@ This Go package wraps the [crypto/ssh package](https://pkg.go.dev/golang.org/x/c
 > explicitly intended interfaces and forwarding destinations. Agent forwarding
 > is denied unless `AgentForwardingCallback` explicitly allows it.
 
-The module requires Go 1.27 or newer. The core package is portable across the
+The module requires Go 1.26.9 or newer. The core package is portable across the
 platforms supported by Go and its dependencies; some examples require Unix
 facilities or programs.
 
