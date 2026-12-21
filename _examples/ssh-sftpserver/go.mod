@@ -14,6 +14,6 @@ require (
 	github.com/echocat/slf4g v1.9.1 // indirect
 	github.com/kr/fs v0.1.0 // indirect
 	github.com/pires/go-proxyproto v0.16.0 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 )
