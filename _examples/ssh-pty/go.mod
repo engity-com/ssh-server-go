@@ -5,7 +5,7 @@ go 1.26.9
 replace github.com/engity-com/ssh-server-go => ../..
 
 require (
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/engity-com/ssh-server-go v0.0.0
 )
 
